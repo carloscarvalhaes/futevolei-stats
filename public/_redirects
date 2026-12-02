@@ -1,0 +1,2 @@
+# Netlify: qualquer rota (ex.: /convite/abc, /g/123) abre o app; o React Router cuida do resto.
+/*    /index.html   200

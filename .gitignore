@@ -1,0 +1,22 @@
+# dependências e build
+node_modules/
+dist/
+dev-dist/
+coverage/
+
+# variáveis de ambiente (chaves) — só o modelo vai para o git
+.env
+.env.*
+
+# sistema / editor
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Supabase CLI (arquivos locais)
+supabase/.temp/
+supabase/.branches/
+
+# configurações locais do Claude
+.claude/settings.local.json

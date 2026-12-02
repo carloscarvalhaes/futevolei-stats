@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- versão "maskable": fundo ocupa tudo e a bola fica na área segura (80% central) -->
+  <rect width="512" height="512" fill="#0f766e"/>
+  <circle cx="256" cy="256" r="120" fill="#facc15"/>
+  <path d="M256 136c-32 48-32 192 0 240M146 208c64 24 156 24 220 0M146 304c64-24 156-24 220 0"
+        fill="none" stroke="#0f766e" stroke-width="13" stroke-linecap="round"/>
+</svg>
